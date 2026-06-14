@@ -1,0 +1,8 @@
+{
+  "id": "UUID",
+  "type": "BOOK | FILM | STATUTE",
+  "title": "Title",
+  "date_published": "YYYY-MM-DD",
+  "metadata": {}
+}
+
