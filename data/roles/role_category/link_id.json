@@ -1,0 +1,11 @@
+{
+  "link_id": "UUID",
+  "person_id": "UUID_REF",
+  "media_id": "UUID_REF",
+  "role_type": "ACTOR | AUTHOR | DIRECTOR",
+  "details": {
+    "verified": true,
+    "source": "URL_OR_CITATION"
+  }
+}
+
